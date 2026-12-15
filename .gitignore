@@ -17,6 +17,11 @@ logs/
 *.log
 npm-debug.log*
 
+# Archivos de agentes de IA 
+CLAUDE.md
+AGENTS.md
+.claude/
+
 # Editores y sistema operativo
 .vscode/*
 !.vscode/extensions.json
