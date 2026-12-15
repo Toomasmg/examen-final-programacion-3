@@ -1,0 +1,14 @@
+{
+  "name": "examen-final-programacion-3",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Examen final Programación III: lógica, API NestJS + GraphQL + MongoDB y frontend React",
+  "workspaces": [
+    "logic",
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
