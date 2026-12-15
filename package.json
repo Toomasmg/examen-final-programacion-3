@@ -1,6 +1,6 @@
 {
   "name": "examen-final-programacion-3",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Examen final Programación III: lógica, API NestJS + GraphQL + MongoDB y frontend React",
   "workspaces": [
@@ -8,6 +8,14 @@
     "enunciado-2-backend",
     "enunciado-3-frontend"
   ],
+  "scripts": {
+    "dev:backend": "npm run start:dev -w enunciado-2-backend",
+    "dev:frontend": "npm run dev -w enunciado-3-frontend",
+    "keypad": "npm start -w enunciado-1-logica --",
+    "build": "npm run build -w enunciado-2-backend && npm run build -w enunciado-3-frontend",
+    "test": "npm test -w enunciado-1-logica && npm test -w enunciado-2-backend",
+    "test:e2e": "npm run test:e2e -w enunciado-2-backend"
+  },
   "engines": {
     "node": ">=20"
   },
