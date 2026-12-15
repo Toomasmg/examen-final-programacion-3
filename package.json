@@ -10,5 +10,9 @@
   ],
   "engines": {
     "node": ">=20"
+  },
+  "overrides": {
+    "@graphql-tools/utils": "^12.1.0",
+    "minimatch": "^11.0.10"
   }
 }
