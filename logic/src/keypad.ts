@@ -1,9 +1,12 @@
 import { AVAILABLE_KEYS, LETTER_POSITIONS } from './keypad-layout';
 
 export class InvalidCharacterError extends Error {
-  constructor(public readonly character: string) {
+  readonly character: string;
+
+  constructor(character: string) {
     super(`El carácter "${character}" no existe en el teclado (solo letras a-z).`);
     this.name = 'InvalidCharacterError';
+    this.character = character;
   }
 }
 
