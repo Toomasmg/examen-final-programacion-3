@@ -1,0 +1,47 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+input CreateProductInput {
+  name: String!
+  price: Float!
+  stock: Int!
+}
+
+"""Políticas de descuento disponibles (patrón Strategy)"""
+enum DiscountPolicy {
+  NONE
+  TEN_PERCENT
+  TWENTY_PERCENT
+}
+
+type Mutation {
+  createProduct(input: CreateProductInput!): Product!
+  updateStock(input: UpdateStockInput!): Product!
+}
+
+type Product {
+  """Precio con la política de descuento aplicada"""
+  finalPrice(discount: DiscountPolicy! = NONE): Float!
+  id: Int!
+
+  """true si hay al menos una unidad"""
+  inStock: Boolean!
+  name: String!
+  price: Float!
+  stock: Int!
+}
+
+type Query {
+  product(id: Int!): Product!
+
+  """Lista los productos, opcionalmente filtrados por nombre"""
+  products(search: String): [Product!]!
+}
+
+input UpdateStockInput {
+  id: Int!
+
+  """Nuevo stock disponible"""
+  stock: Int!
+}
