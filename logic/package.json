@@ -1,0 +1,20 @@
+{
+  "name": "@examen/keypad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enunciado 1: pulsaciones para escribir una palabra en un teclado telefónico",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}
