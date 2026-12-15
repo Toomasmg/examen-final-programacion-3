@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Lockfile generado por npm: GitHub lo colapsa en los diffs
+package-lock.json linguist-generated=true -diff
